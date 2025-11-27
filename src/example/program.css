@@ -1,0 +1,95 @@
+.program
+{
+    height:309px;
+    width:330px;
+    border:1px solid black;
+    background-color:black;
+    margin-left: 416px;
+    margin-top:83px;
+    border-radius: 65px 20px 63px 1px;
+}
+input
+{
+    height: 30px;
+    width:195px ;
+    background-color: white;
+    margin-top: -54px;
+    float: right;
+    margin-right: 37px;
+}
+h6
+{
+    height:12px;
+    width:42px;
+    margin-top: 41px;
+    /* border: 1px solid white; */
+    margin-left:23px;
+    font-size: medium;
+    font-weight: 600;
+    color:white
+}
+button
+{
+    height:54px;
+    width: 151px;
+    border: 1px solid white;
+    margin-left: 30px;
+    font-weight:400;
+    font-size: medium;
+    margin-top: 26px;
+    border-radius:9%;
+}
+.box1{
+    height:291px;
+    width:299px;
+    background-color: white;
+    /* border:1px solid black; */
+    margin-top: -275px;
+    margin-left: 857px;
+}
+.box1 h3
+{
+    color:black;
+    height: 45px;
+    width: 201px;
+   
+}
+.box1 h4
+{
+    font-size: larger;
+     height: 41px;
+     width: 228px;
+     margin-left: 15px;
+     /* border: 1px solid black; */
+}
+.btn1
+{
+    height:44px;
+    width: 86px;
+    background-color: red;
+    margin-top:-6px;
+    margin-left: -3px;
+}
+.btn2
+{
+     height:44px;
+    width: 86px;
+    background-color: yellow;
+    margin-top:-6px;
+    margin-left: -19px;
+    margin-inline: 14px;
+    float: right;
+    margin-right: -40px;
+
+}
+.btn3
+{
+    
+     height:44px;
+    width: 86px;
+    background-color: green;
+    margin-top:-5px;
+    margin-right: 1px;
+    margin-inline: 10px;
+    float: right;
+}
